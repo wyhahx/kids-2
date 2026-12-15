@@ -238,6 +238,10 @@ h2 em{font-style:normal;color:var(--accent)}
   .lu-hint{display:none;}
 }
 </style>
+
+<style id="uq-kids-css">
+.uq-ch{display:inline-block;will-change:transform}
+</style>
 </head>
 <body>
 
@@ -512,6 +516,51 @@ h2 em{font-style:normal;color:var(--accent)}
   window.addEventListener('scroll', function(){ window.requestAnimationFrame(onProg); }, { passive: true });
   window.addEventListener('resize', onProg);
   onProg();
+})();
+</script>
+
+<script id="uq-kids-js">
+(function(){
+  var h = document.querySelector('.hero h1') || document.querySelector('h1');
+  if (!h) return;
+  var text = h.textContent;
+  h.textContent = '';
+  var letters = [];
+  for (var i = 0; i < text.length; i++){
+    var s = document.createElement('span');
+    s.className = 'uq-ch';
+    s.textContent = text.charAt(i);
+    if (text.charAt(i) === ' ') s.style.whiteSpace = 'pre';
+    h.appendChild(s);
+    letters.push(s);
+  }
+  var busy = false;
+  function hop(){
+    if (busy) return;
+    busy = true;
+    var t0 = performance.now();
+    function tick(now){
+      var t = (now - t0) / 1400;
+      if (t >= 1){
+        for (var z = 0; z < letters.length; z++) letters[z].style.transform = '';
+        busy = false;
+        return;
+      }
+      for (var j = 0; j < letters.length; j++){
+        var d = (t - j * 0.015) / 0.45;
+        var y = 0, rot = 0;
+        if (d > 0 && d < 1){
+          y = Math.sin(d * Math.PI) * 14;
+          rot = Math.sin(d * Math.PI * 2) * 6;
+        }
+        letters[j].style.transform = 'translateY(' + (-y).toFixed(1) + 'px) rotate(' + rot.toFixed(1) + 'deg)';
+      }
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+  h.addEventListener('mouseenter', hop);
+  h.addEventListener('click', hop);
 })();
 </script>
 </body>
