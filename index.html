@@ -209,39 +209,6 @@ h2 em{font-style:normal;color:var(--accent)}
   *{transition:none!important;animation:none!important}
 }
 </style>
-
-<style id="lu-story-css">
-.lu-story{position:relative;background:#F6FAF7;color:#1B2620;margin:0;padding:0;--lu-ink:#1B2620;--lu-mut:#5C6F63;--lu-acc:#32774F;--lu-line:#CFE3D7;--lu-card:rgba(255,255,255,.86);--lu-serif:'Bitter',Georgia,serif;--lu-sans:'Nunito Sans',system-ui,sans-serif;--lu-w:500;--lu-tt:none;}
-
-.lu-stick{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden;isolation:isolate;}
-.lu-scene{position:absolute;inset:0;opacity:0;visibility:hidden;will-change:opacity;}
-.lu-scene:first-child{opacity:1;visibility:visible;}
-.lu-bg{position:absolute;inset:0;background-size:cover;background-position:center;transform-origin:50% 50%;will-change:transform;}
-.lu-scene::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.18) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.55) 100%);}
-.lu-cap{position:absolute;left:clamp(18px,4.5vw,64px);bottom:clamp(26px,7vh,68px);z-index:3;max-width:min(430px,86vw);padding:22px 24px;border-radius:16px;background:var(--lu-card);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--lu-line);color:var(--lu-ink);}
-.lu-num{font-family:var(--lu-sans);font-weight:600;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--lu-acc);}
-.lu-title{font-family:var(--lu-serif);font-weight:var(--lu-w);font-size:clamp(26px,3.1vw,40px);line-height:1.04;margin:8px 0 6px;text-transform:var(--lu-tt);}
-.lu-text{font-family:var(--lu-sans);font-size:13px;line-height:1.5;color:var(--lu-mut);margin:0;}
-.lu-dots{position:absolute;right:clamp(16px,2.4vw,34px);top:50%;transform:translateY(-50%);z-index:5;display:flex;flex-direction:column;gap:10px;}
-.lu-dot{width:8px;height:8px;border-radius:50%;background:#fff;opacity:.5;box-shadow:0 0 0 1px rgba(0,0,0,.25);transition:opacity .25s,transform .25s,background .25s;}
-.lu-dot.is-on{background:var(--lu-acc);opacity:1;transform:scale(1.5);box-shadow:0 0 0 1px rgba(0,0,0,.35);}
-.lu-count{position:absolute;right:clamp(18px,4.5vw,64px);top:clamp(70px,10vh,96px);z-index:5;font-family:var(--lu-sans);font-size:10.5px;letter-spacing:.18em;color:#fff;opacity:.85;text-shadow:0 1px 8px rgba(0,0,0,.4);}
-.lu-hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:5;font-family:var(--lu-sans);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#fff;opacity:.75;text-shadow:0 1px 8px rgba(0,0,0,.45);display:flex;flex-direction:column;align-items:center;gap:6px;transition:opacity .3s;}
-.lu-hint i{display:block;width:1px;height:20px;background:linear-gradient(180deg,var(--lu-acc),transparent);animation:luDrip 1.8s ease-in-out infinite;}
-@keyframes luDrip{0%{transform:scaleY(.2);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(.2);transform-origin:bottom}}
-.lu-prog{position:fixed;left:0;top:0;right:0;height:2px;z-index:9998;pointer-events:none;}
-.lu-prog i{display:block;height:100%;background:#32774F;transform-origin:0 50%;transform:scaleX(0);}
-@media(max-width:640px){
-  .lu-cap{left:12px;right:12px;bottom:16px;max-width:none;padding:16px 16px 18px;}
-  .lu-title{font-size:24px;}
-  .lu-text{font-size:12px;}
-  .lu-hint{display:none;}
-}
-</style>
-
-<style id="uq-kids-css">
-.uq-ch{display:inline-block;will-change:transform}
-</style>
 </head>
 <body>
 
@@ -281,47 +248,6 @@ h2 em{font-style:normal;color:var(--accent)}
     </div>
   </div>
 </section>
-
-<div class="lu-story" id="lu-story" role="region" aria-label="УМКА: занятия, подготовка к школе, продлёнка">
-  <div class="lu-stick">
-    <div class="lu-scene" role="img" aria-label="Чем занимаемся">
-      <div class="lu-bg" style="background-image:url('img/i1.jpg')"></div>
-      <div class="lu-cap">
-        <div class="lu-num">01 — ЗАНЯТИЯ</div>
-        <div class="lu-title">Чем занимаемся</div>
-        <div class="lu-text">Развитие 3–5 лет, игры и логика. Занятия по возрасту, без перегрузки.</div>
-      </div>
-    </div>
-    <div class="lu-scene" role="img" aria-label="Подготовка к школе">
-      <div class="lu-bg" style="background-image:url('img/i2.jpg')"></div>
-      <div class="lu-cap">
-        <div class="lu-num">02 — ШКОЛА</div>
-        <div class="lu-title">Подготовка к школе</div>
-        <div class="lu-text">Чтение, счёт и внимание. Небольшие группы — до 8 детей.</div>
-      </div>
-    </div>
-    <div class="lu-scene" role="img" aria-label="Лепка, рисование, поделки">
-      <div class="lu-bg" style="background-image:url('img/i3.jpg')"></div>
-      <div class="lu-cap">
-        <div class="lu-num">03 — ТВОРЧЕСТВО</div>
-        <div class="lu-title">Лепка, рисование, поделки</div>
-        <div class="lu-text">Творчество без оценок: важно, чтобы ребёнок пробовал.</div>
-      </div>
-    </div>
-    <div class="lu-scene" role="img" aria-label="Продлёнка для школьников">
-      <div class="lu-bg" style="background-image:url('img/i4.jpg')"></div>
-      <div class="lu-cap">
-        <div class="lu-num">04 — ПРОДЛЁНКА</div>
-        <div class="lu-title">Продлёнка для школьников</div>
-        <div class="lu-text">Уроки и прогулки до 19:00, с обедом и присмотром.</div>
-      </div>
-    </div>
-    <div class="lu-dots" aria-hidden="true"><i class="lu-dot is-on"></i><i class="lu-dot"></i><i class="lu-dot"></i><i class="lu-dot"></i></div>
-    <div class="lu-count" aria-hidden="true">01 / 04</div>
-    <div class="lu-hint" aria-hidden="true"><i></i>прокрутите</div>
-  </div>
-</div>
-
 
 <section class="sec" id="gallery">
   <div class="head rv">
@@ -449,118 +375,6 @@ h2 em{font-style:normal;color:var(--accent)}
       }
     });
   }
-})();
-</script>
-
-<script id="lu-story-js">
-(function(){
-  var story = document.querySelector('.lu-story');
-  if (!story) return;
-  var scenes = [].slice.call(story.querySelectorAll('.lu-scene'));
-  var dots = [].slice.call(story.querySelectorAll('.lu-dot'));
-  var count = story.querySelector('.lu-count');
-  var hint = story.querySelector('.lu-hint');
-  var n = scenes.length;
-  if (!n) return;
-  story.style.height = (n * 100) + 'vh';
-  function clamp(v){ return v < 0 ? 0 : v > 1 ? 1 : v; }
-  function pad(x){ return (x < 10 ? '0' : '') + x; }
-  var last = -1;
-  function update(){
-    var r = story.getBoundingClientRect();
-    var vh = window.innerHeight || document.documentElement.clientHeight;
-    var total = Math.max(1, story.offsetHeight - vh);
-    var p = clamp(-r.top / total);
-    var x = p * n;
-    var idx = Math.min(n - 1, Math.max(0, Math.floor(x)));
-    for (var i = 0; i < n; i++){
-      var sc = scenes[i];
-      var a = 1;
-      if (i > 0) a = clamp((x - (i - 0.12)) / 0.24);
-      if (i < n - 1) a *= clamp(((i + 1 + 0.12) - x) / 0.24);
-      sc.style.opacity = a;
-      sc.style.visibility = a > 0.001 ? 'visible' : 'hidden';
-      sc.style.zIndex = i === idx ? 3 : 1;
-      var bg = sc.querySelector('.lu-bg');
-      if (bg){
-        var t = clamp(x - i);
-        var s = 1.10 - 0.10 * t;
-        var tx = (i % 2 ? 1 : -1) * 24 * (1 - t);
-        bg.style.transform = 'translate3d(' + tx.toFixed(2) + 'px,0,0) scale(' + s.toFixed(4) + ')';
-      }
-    }
-    if (idx !== last){
-      last = idx;
-      for (var k = 0; k < dots.length; k++) dots[k].classList.toggle('is-on', k === idx);
-      if (count) count.textContent = pad(idx + 1) + ' / ' + pad(n);
-    }
-    if (hint) hint.style.opacity = p > 0.02 ? '0' : '0.75';
-  }
-  var ticking = false;
-  function onScroll(){
-    if (!ticking){ ticking = true; window.requestAnimationFrame(function(){ ticking = false; update(); }); }
-  }
-  window.addEventListener('scroll', onScroll, { passive: true });
-  window.addEventListener('resize', onScroll);
-  update();
-  var prog = document.createElement('div');
-  prog.className = 'lu-prog'; prog.setAttribute('aria-hidden','true');
-  prog.innerHTML = '<i></i>';
-  document.body.appendChild(prog);
-  var bar = prog.firstChild;
-  function onProg(){
-    var d = document.documentElement;
-    var max = d.scrollHeight - d.clientHeight;
-    bar.style.transform = 'scaleX(' + (max > 0 ? clamp(d.scrollTop / max) : 0).toFixed(3) + ')';
-  }
-  window.addEventListener('scroll', function(){ window.requestAnimationFrame(onProg); }, { passive: true });
-  window.addEventListener('resize', onProg);
-  onProg();
-})();
-</script>
-
-<script id="uq-kids-js">
-(function(){
-  var h = document.querySelector('.hero h1') || document.querySelector('h1');
-  if (!h) return;
-  var text = h.textContent;
-  h.textContent = '';
-  var letters = [];
-  for (var i = 0; i < text.length; i++){
-    var s = document.createElement('span');
-    s.className = 'uq-ch';
-    s.textContent = text.charAt(i);
-    if (text.charAt(i) === ' ') s.style.whiteSpace = 'pre';
-    h.appendChild(s);
-    letters.push(s);
-  }
-  var busy = false;
-  function hop(){
-    if (busy) return;
-    busy = true;
-    var t0 = performance.now();
-    function tick(now){
-      var t = (now - t0) / 1400;
-      if (t >= 1){
-        for (var z = 0; z < letters.length; z++) letters[z].style.transform = '';
-        busy = false;
-        return;
-      }
-      for (var j = 0; j < letters.length; j++){
-        var d = (t - j * 0.015) / 0.45;
-        var y = 0, rot = 0;
-        if (d > 0 && d < 1){
-          y = Math.sin(d * Math.PI) * 14;
-          rot = Math.sin(d * Math.PI * 2) * 6;
-        }
-        letters[j].style.transform = 'translateY(' + (-y).toFixed(1) + 'px) rotate(' + rot.toFixed(1) + 'deg)';
-      }
-      requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
-  }
-  h.addEventListener('mouseenter', hop);
-  h.addEventListener('click', hop);
 })();
 </script>
 </body>
